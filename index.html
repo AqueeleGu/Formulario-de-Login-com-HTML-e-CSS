@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulário de Login em HTML e CSS</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+    <div class="login_form">
+        <form action="#">
+            <h3>Entrar com</h3>
+            <div class="login_option">
+                <div class="option">
+                    <a href="#">
+                        <img src="img/google.png" alt="Google" />
+                        <span>Google</span>
+                    </a>
+                </div>
+                <div class="option">
+                    <a href="#">
+                        <img src="img/apple.png" alt="Apple" />
+                        <span>Apple</span>
+                    </a>
+                </div>
+            </div>
+            <p class="separator">
+                <span>ou</span>
+            </p>
+            <div class="input_box">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Digite o endereço de email" required />
+            </div>
+            <div class="input_box">
+                <div class="password_title">
+                    <label for="password">Senha</label>
+                    <a href="#">Esqueceu a senha?</a>
+                </div>
+                <input type="password" id="password" placeholder="Digite sua senha" required />
+            </div>
+            <button type="submit">Entrar</button>
+            <p class="sign_up">Não tem uma conta? <a href="#">Cadastre-se</a></p>
+        </form>
+    </div>
+</body>
+
+</html>
